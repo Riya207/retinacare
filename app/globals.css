@@ -1,26 +1,146 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* --- Colors --- */
+  --color-background: hsl(210 20% 99%);
+  --color-foreground: hsl(215 25% 17%);
+
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(215 25% 17%);
+
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(215 25% 17%);
+
+  --color-primary: hsl(199 89% 48%);
+  --color-primary-foreground: hsl(0 0% 100%);
+
+  --color-secondary: hsl(200 85% 96%);
+  --color-secondary-foreground: hsl(199 89% 35%);
+
+  --color-muted: hsl(210 20% 96%);
+  --color-muted-foreground: hsl(215 16% 47%);
+
+  --color-accent: hsl(12 76% 61%);
+  --color-accent-foreground: hsl(0 0% 100%);
+
+  --color-success: hsl(160 84% 39%);
+  --color-success-foreground: hsl(0 0% 100%);
+
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(0 0% 100%);
+
+  --color-border: hsl(214 32% 91%);
+  --color-input: hsl(214 32% 91%);
+  --color-ring: hsl(199 89% 48%);
+
+  /* --- Custom Medical Colors --- */
+  --color-medical-blue: hsl(199 89% 48%);
+  --color-medical-blue-light: hsl(200 85% 96%);
+  --color-medical-blue-dark: hsl(199 89% 35%);
+  --color-medical-teal: hsl(174 62% 47%);
+  --color-medical-navy: hsl(215 50% 23%);
+
+  /* --- Sidebar Specific --- */
+  --color-sidebar-background: hsl(0 0% 98%);
+  --color-sidebar-foreground: hsl(240 5% 26%);
+  --color-sidebar-primary: hsl(199 89% 48%);
+  --color-sidebar-primary-foreground: hsl(0 0% 100%);
+  --color-sidebar-accent: hsl(200 85% 96%);
+  --color-sidebar-accent-foreground: hsl(199 89% 35%);
+  --color-sidebar-border: hsl(220 13% 91%);
+  --color-sidebar-ring: hsl(199 89% 48%);
+
+  /* --- Design Tokens --- */
+  --radius-xl: 0.625rem;
+  --shadow-medical: 0 4px 24px -4px hsl(199 89% 48% / 0.12);
+  --shadow-medical-hover: 0 8px 32px -4px hsl(199 89% 48% / 0.2);
+
+  /* --- Custom Animations/Gradients --- */
+  --background-image-hero-gradient: linear-gradient(
+    135deg,
+    hsl(200 85% 96%) 0%,
+    hsl(199 89% 90%) 100%
+  );
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* Base Styles */
+@layer base {
+  *,
+  ::after,
+  ::before {
+    @apply border-border;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Poppins", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Poppins", sans-serif;
+    @apply font-bold tracking-tight;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom Components */
+@layer components {
+  .section-heading {
+    @apply text-3xl md:text-4xl font-bold text-foreground mb-4;
+  }
+
+  .section-subheading {
+    @apply text-lg text-muted-foreground max-w-2xl;
+  }
+
+  .container-section {
+    @apply container mx-auto px-4 py-16 md:py-24;
+  }
+
+  .gradient-hero {
+    background-image: var(--background-image-hero-gradient);
+  }
+
+  .card-medical {
+    @apply bg-card rounded-xl border border-border p-6;
+    box-shadow: var(--shadow-medical);
+    transition: all 0.3s ease;
+  }
+
+  .card-medical:hover {
+    box-shadow: var(--shadow-medical-hover);
+    transform: translateY(-2px);
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 px-6 py-3 rounded-lg font-semibold transition-all duration-200;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground hover:bg-secondary/80 px-6 py-3 rounded-lg font-semibold transition-all duration-200;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90 px-6 py-3 rounded-lg font-semibold transition-all duration-200;
+  }
+
+  .stat-card {
+    @apply bg-primary text-primary-foreground p-6 rounded-xl;
+  }
+
+  .feature-icon {
+    @apply w-12 h-12 rounded-lg bg-secondary flex items-center justify-center text-primary;
+  }
+
+  .nav-link {
+    @apply text-foreground/80 hover:text-primary transition-colors font-medium;
+  }
+
+  .nav-link-active {
+    @apply text-primary font-semibold;
+  }
 }
