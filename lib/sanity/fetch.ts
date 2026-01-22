@@ -1,21 +1,51 @@
-import { client } from "./client";
+import { client, liveClient } from "./client";
 import {
+  addonsQuery,
   blogPostBySlugQuery,
   blogPostSlugsQuery,
   blogPostsQuery,
+  equipmentQuery,
+  featuresQuery,
+  pricingPackagesQuery,
 } from "./queries";
-import type { BlogPost } from "./types";
+import type {
+  Addon,
+  BlogPost,
+  Equipment,
+  Feature,
+  PricingPackage,
+} from "./types";
 
+// Blog functions (using liveClient for real-time updates)
 export async function getBlogPosts(): Promise<BlogPost[]> {
-  return client.fetch(blogPostsQuery);
+  return liveClient.fetch(blogPostsQuery);
 }
 
 export async function getBlogPostBySlug(
   slug: string,
 ): Promise<BlogPost | null> {
-  return client.fetch(blogPostBySlugQuery, { slug });
+  return liveClient.fetch(blogPostBySlugQuery, { slug });
 }
 
 export async function getBlogPostSlugs(): Promise<{ slug: string }[]> {
-  return client.fetch(blogPostSlugsQuery);
+  return liveClient.fetch(blogPostSlugsQuery);
+}
+
+// Pricing functions (using liveClient for real-time updates)
+export async function getPricingPackages(): Promise<PricingPackage[]> {
+  return liveClient.fetch(pricingPackagesQuery);
+}
+
+export async function getAddons(): Promise<Addon[]> {
+  return liveClient.fetch(addonsQuery);
+}
+
+// Feature functions (using CDN client - less frequently updated)
+export async function getFeatures(): Promise<Feature[]> {
+  return client.fetch(featuresQuery);
+}
+
+// Equipment functions (using CDN client - less frequently updated)
+export async function getEquipment(): Promise<Equipment[]> {
+  return client.fetch(equipmentQuery);
 }

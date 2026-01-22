@@ -9,8 +9,8 @@ export default function Home() {
   return (
     <div>
       <HeroSection />
-      <WhyChooseUs />
       <EquipmentSection />
+      <WhyChooseUs />
       <WhoIsThisFor />
       <TestimonialsSection />
       <CTASection />

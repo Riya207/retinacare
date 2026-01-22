@@ -4,6 +4,8 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { getBlogPosts, urlFor } from "@/lib/sanity";
 
+export const revalidate = 0; // Always fetch fresh data
+
 function formatDate(dateString: string): string {
   return new Date(dateString).toLocaleDateString("en-US", {
     year: "numeric",

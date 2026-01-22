@@ -28,3 +28,57 @@ export interface BlogPost {
   publishedAt: string;
   content?: PortableTextBlock[];
 }
+
+export interface PricingPackage {
+  _id: string;
+  name: string;
+  slug: {
+    current: string;
+  };
+  description?: string;
+  price: number;
+  priceLabel: string;
+  isPopular: boolean;
+  features: string[];
+  order: number;
+}
+
+export interface Addon {
+  _id: string;
+  name: string;
+  description?: string;
+  isIncluded: boolean;
+  order: number;
+}
+
+export interface Feature {
+  _id: string;
+  title: string;
+  description: string;
+  iconName: string;
+  order: number;
+}
+
+export interface Equipment {
+  _id: string;
+  title: string;
+  description?: string;
+  image: SanityImage;
+  features: string[];
+  isHighlighted: boolean;
+  highlightText?: string;
+  order: number;
+}
+
+export interface ContactSubmission {
+  _id: string;
+  name: string;
+  email: string;
+  phone: string;
+  service?: string;
+  surgeryDate?: string;
+  message?: string;
+  submittedAt: string;
+  status: "new" | "contacted" | "in-progress" | "resolved";
+  notes?: string;
+}

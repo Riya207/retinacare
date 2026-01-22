@@ -1,15 +1,16 @@
 import { ArrowRight, Check, Mail, Phone, Star } from "lucide-react";
 import Link from "next/link";
-import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
+import { getAddons, getPricingPackages } from "@/lib/sanity";
 
-const packages = [
+// Fallback data when CMS is empty
+const fallbackPackages = [
   {
+    _id: "fallback-1",
     name: "1 Week Recovery Bundle",
-    price: "$395",
-    period: "per bundle",
+    priceLabel: "$395/bundle",
     description: "Perfect for short-term healing needs",
-    popular: false,
+    isPopular: false,
     features: [
       "Face-down recovery chair",
       "Adjustable face-down recovery bed",
@@ -20,11 +21,11 @@ const packages = [
     ],
   },
   {
+    _id: "fallback-2",
     name: "10 Days Recovery Bundle",
-    price: "$475",
-    period: "per bundle",
+    priceLabel: "$475/bundle",
     description: "Ideal for most surgeon-recommended recovery periods",
-    popular: true,
+    isPopular: true,
     features: [
       "Face-down recovery chair",
       "Adjustable face-down recovery bed",
@@ -36,11 +37,11 @@ const packages = [
     ],
   },
   {
+    _id: "fallback-3",
     name: "2 Weeks Recovery Bundle",
-    price: "$550",
-    period: "per bundle",
+    priceLabel: "$550/bundle",
     description: "Best choice for longer face-down requirements",
-    popular: false,
+    isPopular: false,
     features: [
       "Face-down recovery chair",
       "Adjustable face-down recovery bed",
@@ -54,25 +55,38 @@ const packages = [
   },
 ];
 
-const addons = [
+const fallbackAddons = [
   {
+    _id: "addon-1",
     name: "2-Way Adjustable Mirror",
     description: "For entertainment and interaction without lifting your head",
-    included: true,
+    isIncluded: true,
   },
   {
+    _id: "addon-2",
     name: "Portable Car Piece",
     description: "Ensures correct positioning even during travel",
-    included: true,
+    isIncluded: true,
   },
   {
+    _id: "addon-3",
     name: "Sanitized Padding & Face Cushions",
     description: "Fresh, clean cushions for every rental",
-    included: true,
+    isIncluded: true,
   },
 ];
 
-export default function Pricing() {
+export const revalidate = 0; // Always fetch fresh data
+
+export default async function Pricing() {
+  const [packagesData, addonsData] = await Promise.all([
+    getPricingPackages(),
+    getAddons(),
+  ]);
+
+  // Use CMS data if available, otherwise use fallback
+  const packages = packagesData.length > 0 ? packagesData : fallbackPackages;
+  const addons = addonsData.length > 0 ? addonsData : fallbackAddons;
   return (
     <>
       <section className="gradient-hero py-16 md:py-24">
@@ -92,32 +106,34 @@ export default function Pricing() {
         <div className="grid md:grid-cols-3 gap-8">
           {packages.map((pkg) => (
             <div
-              key={pkg.name}
+              key={pkg._id}
               className={`relative rounded-2xl bg-card border ${
-                pkg.popular
+                pkg.isPopular
                   ? "border-primary ring-2 ring-primary/20 scale-105"
                   : "border-border"
               } overflow-hidden`}
             >
-              {pkg.popular && (
+              {pkg.isPopular && (
                 <div className="absolute top-0 left-0 right-0 bg-primary text-primary-foreground text-center py-2 text-sm font-medium flex items-center justify-center gap-2">
                   <Star className="w-4 h-4" />
                   Most Popular
                 </div>
               )}
-              <div className={`p-8 ${pkg.popular ? "pt-14" : ""}`}>
+              <div className={`p-8 ${pkg.isPopular ? "pt-14" : ""}`}>
                 <h3 className="font-heading text-xl font-bold text-foreground mb-2">
                   {pkg.name}
                 </h3>
-                <p className="text-muted-foreground text-sm mb-6">
-                  {pkg.description}
-                </p>
+                {pkg.description && (
+                  <p className="text-muted-foreground text-sm mb-6">
+                    {pkg.description}
+                  </p>
+                )}
                 <div className="mb-6">
                   <span className="text-4xl font-bold text-foreground">
-                    {pkg.price}
+                    {pkg.priceLabel.split("/")[0]}
                   </span>
                   <span className="text-muted-foreground ml-2">
-                    / {pkg.period}
+                    / {pkg.priceLabel.split("/")[1] || "bundle"}
                   </span>
                 </div>
                 <ul className="space-y-3 mb-8">
@@ -133,7 +149,7 @@ export default function Pricing() {
                 <Button
                   asChild
                   className="w-full"
-                  variant={pkg.popular ? "default" : "outline"}
+                  variant={pkg.isPopular ? "default" : "outline"}
                   size="lg"
                 >
                   <Link href="/contact">
@@ -162,27 +178,31 @@ export default function Pricing() {
           </div>
 
           <div className="space-y-4">
-            {addons.map((addon) => (
-              <div
-                key={addon.name}
-                className="bg-card rounded-xl p-6 border border-border flex items-start gap-4"
-              >
-                <div className="w-8 h-8 rounded-full bg-success/10 flex items-center justify-center shrink-0">
-                  <Check className="w-5 h-5 text-success" />
+            {addons
+              .filter((addon) => addon.isIncluded)
+              .map((addon) => (
+                <div
+                  key={addon._id}
+                  className="bg-card rounded-xl p-6 border border-border flex items-start gap-4"
+                >
+                  <div className="w-8 h-8 rounded-full bg-success/10 flex items-center justify-center shrink-0">
+                    <Check className="w-5 h-5 text-success" />
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-foreground mb-1">
+                      {addon.name}
+                    </h3>
+                    {addon.description && (
+                      <p className="text-muted-foreground text-sm">
+                        {addon.description}
+                      </p>
+                    )}
+                  </div>
+                  <span className="ml-auto text-success font-medium text-sm">
+                    Included
+                  </span>
                 </div>
-                <div>
-                  <h3 className="font-semibold text-foreground mb-1">
-                    {addon.name}
-                  </h3>
-                  <p className="text-muted-foreground text-sm">
-                    {addon.description}
-                  </p>
-                </div>
-                <span className="ml-auto text-success font-medium text-sm">
-                  Included
-                </span>
-              </div>
-            ))}
+              ))}
           </div>
         </div>
       </section>

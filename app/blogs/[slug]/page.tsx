@@ -7,6 +7,8 @@ import { PortableText } from "next-sanity";
 import { Button } from "@/components/ui/button";
 import { getBlogPostBySlug, getBlogPostSlugs, urlFor } from "@/lib/sanity";
 
+export const revalidate = 0; // Always fetch fresh data
+
 type Props = {
   params: Promise<{ slug: string }>;
 };

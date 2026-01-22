@@ -1,4 +1,19 @@
 export { client } from "./client";
-export { getBlogPostBySlug, getBlogPostSlugs, getBlogPosts } from "./fetch";
+export {
+  getAddons,
+  getBlogPostBySlug,
+  getBlogPostSlugs,
+  getBlogPosts,
+  getEquipment,
+  getFeatures,
+  getPricingPackages,
+} from "./fetch";
 export { urlFor } from "./image";
-export type { BlogPost, SanityImage } from "./types";
+export type {
+  Addon,
+  BlogPost,
+  Equipment,
+  Feature,
+  PricingPackage,
+  SanityImage,
+} from "./types";

@@ -42,16 +42,31 @@ export default function ContactForm() {
   });
 
   const onSubmit = async (data: ContactFormData) => {
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1000));
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(data),
+      });
 
-    console.log("Form data:", data);
+      if (!response.ok) {
+        const errorData = await response.json();
+        throw new Error(errorData.error || "Failed to submit form");
+      }
 
-    toast.success("Thank you! We'll contact you shortly.", {
-      description: "Our team typically responds within 2-4 hours.",
-    });
+      toast.success("Thank you! We'll contact you shortly.", {
+        description: "Our team typically responds within 2-4 hours.",
+      });
 
-    reset();
+      reset();
+    } catch (error) {
+      toast.error("Something went wrong", {
+        description:
+          error instanceof Error ? error.message : "Please try again later.",
+      });
+    }
   };
 
   return (
@@ -108,14 +123,14 @@ export default function ContactForm() {
                     <SelectItem value="1-week">
                       1 Week Recovery Bundle
                     </SelectItem>
-                    <SelectItem value="10-day">
+                    <SelectItem value="10-days">
                       10 Days Recovery Bundle
                     </SelectItem>
-                    <SelectItem value="2-week">
+                    <SelectItem value="2-weeks">
                       2 Weeks Recovery Bundle
                     </SelectItem>
                     <SelectItem value="custom">Custom Duration</SelectItem>
-                    <SelectItem value="inquiry">General Inquiry</SelectItem>
+                    <SelectItem value="general">General Inquiry</SelectItem>
                   </SelectContent>
                 </Select>
               )}

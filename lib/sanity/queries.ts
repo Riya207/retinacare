@@ -34,3 +34,53 @@ export const blogPostSlugsQuery = groq`
     "slug": slug.current
   }
 `;
+
+// Pricing queries
+export const pricingPackagesQuery = groq`
+  *[_type == "pricingPackage"] | order(order asc) {
+    _id,
+    name,
+    slug,
+    description,
+    price,
+    priceLabel,
+    isPopular,
+    features,
+    order
+  }
+`;
+
+export const addonsQuery = groq`
+  *[_type == "addon"] | order(order asc) {
+    _id,
+    name,
+    description,
+    isIncluded,
+    order
+  }
+`;
+
+// Feature queries
+export const featuresQuery = groq`
+  *[_type == "feature"] | order(order asc) {
+    _id,
+    title,
+    description,
+    iconName,
+    order
+  }
+`;
+
+// Equipment queries
+export const equipmentQuery = groq`
+  *[_type == "equipment"] | order(order asc) {
+    _id,
+    title,
+    description,
+    image,
+    features,
+    isHighlighted,
+    highlightText,
+    order
+  }
+`;
