@@ -40,7 +40,7 @@ const equipment = [
       "Adjustable mirror system",
       "Portable car support accessories",
     ],
-    image: "/complete-recovery-bundle.png",
+    image: "/facedown-bundle.png",
     highlight: true,
   },
 ];

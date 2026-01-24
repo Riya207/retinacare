@@ -1,8 +1,15 @@
 import { ArrowRight, Calendar, Clock, User } from "lucide-react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { getBlogPosts, urlFor } from "@/lib/sanity";
+
+export const metadata: Metadata = {
+  title: "Recovery Resources & Blog",
+  description:
+    "Explore our collection of expert resources, tips, and guides on vitrectomy recovery, face-down equipment, and retinal surgery healing.",
+};
 
 export const revalidate = 0; // Always fetch fresh data
 

@@ -1,5 +1,6 @@
 "use client";
 import { Mail, Menu, Phone, X } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -50,12 +51,14 @@ export default function Header() {
       <nav className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href="/" className="flex items-center gap-2">
-            <div className="font-heading">
-              <span className="text-xl font-bold text-foreground">
-                Retina Care
-              </span>
-              <span className="text-xl font-bold text-primary"> Rentals</span>
-            </div>
+            <Image
+              src="/logo.svg"
+              alt="Retina Care Rentals"
+              width={200}
+              height={50}
+              className="h-12 md:h-14 w-auto"
+              priority
+            />
           </Link>
 
           {/* Desktop Navigation */}

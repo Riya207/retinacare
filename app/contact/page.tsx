@@ -1,5 +1,12 @@
 import { CheckCircle, Clock, Mail, MapPin, Phone } from "lucide-react";
+import type { Metadata } from "next";
 import ContactForm from "@/components/contact/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Contact Us",
+  description:
+    "Get in touch with Retina Care Rentals. We're here to help you with your face-down recovery equipment needs. Serving Toronto and the GTA 7 days a week.",
+};
 
 const contactInfo = [
   {

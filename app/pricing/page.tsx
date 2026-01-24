@@ -1,7 +1,14 @@
 import { ArrowRight, Check, Mail, Phone, Star } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { getAddons, getPricingPackages } from "@/lib/sanity";
+
+export const metadata: Metadata = {
+  title: "Pricing & Packages",
+  description:
+    "Affordable face-down recovery equipment rental bundles and add-ons. Serving Toronto & GTA with reliable medical equipment for your post-surgery needs.",
+};
 
 // Fallback data when CMS is empty
 const fallbackPackages = [
