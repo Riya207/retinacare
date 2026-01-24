@@ -21,17 +21,17 @@ const features = [
 
 const equipmentImages = [
   {
-    src: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?q=80&w=800&auto=format&fit=crop",
+    src: "/facedown-chair.png",
     title: "Face-Down Recovery Chair",
     description: "Ergonomic design for daytime recovery",
   },
   {
-    src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=800&auto=format&fit=crop",
+    src: "/facedown-bed.png",
     title: "Face-Down Recovery Bed",
     description: "Comfortable sleeping during recovery",
   },
   {
-    src: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?q=80&w=800&auto=format&fit=crop",
+    src: "/facedown-bundle.png",
     title: "Complete Recovery Bundle",
     description: "Everything you need for healing",
   },

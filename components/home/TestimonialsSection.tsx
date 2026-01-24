@@ -33,13 +33,16 @@ const testimonials = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="bg-primary text-primary-foreground">
+    <section className="bg-linear-to-b from-slate-50 to-white">
       <div className="container-section">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <p className="text-primary font-medium mb-2 tracking-wide uppercase text-sm">
+            Testimonials
+          </p>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900">
             What Patients Love About Us
           </h2>
-          <p className="text-primary-foreground/80 max-w-2xl mx-auto">
+          <p className="text-slate-600 max-w-2xl mx-auto">
             Your comfort and recovery success are our top priorities. Here's
             what our patients say.
           </p>
@@ -49,44 +52,44 @@ export default function TestimonialsSection() {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="bg-primary-foreground/10 backdrop-blur-sm rounded-xl p-6"
+              className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md hover:border-slate-200 transition-all duration-300"
             >
-              <Quote className="w-8 h-8 text-primary-foreground/30 mb-4" />
+              <Quote className="w-8 h-8 text-primary/20 mb-4" />
               <div className="flex gap-1 mb-4">
                 {Array.from({ length: testimonial.rating }).map((_, i) => (
                   <Star
                     key={i}
-                    className="w-4 h-4 fill-current text-yellow-400"
+                    className="w-4 h-4 fill-amber-400 text-amber-400"
                   />
                 ))}
               </div>
-              <p className="text-primary-foreground/90 mb-6 leading-relaxed">
+              <p className="text-slate-700 mb-6 leading-relaxed">
                 "{testimonial.content}"
               </p>
-              <div>
-                <div className="font-semibold">{testimonial.name}</div>
-                <div className="text-primary-foreground/60 text-sm">
-                  {testimonial.role}
+              <div className="border-t border-slate-100 pt-4">
+                <div className="font-semibold text-slate-900">
+                  {testimonial.name}
                 </div>
+                <div className="text-slate-500 text-sm">{testimonial.role}</div>
               </div>
             </div>
           ))}
         </div>
 
-        <div className="mt-12 flex flex-wrap justify-center gap-8 items-center">
+        <div className="mt-16 bg-primary/5 rounded-2xl p-8 flex flex-wrap justify-center gap-12 items-center">
           <div className="text-center">
-            <div className="text-4xl font-bold">500+</div>
-            <div className="text-primary-foreground/80">Patients Served</div>
+            <div className="text-4xl font-bold text-primary">500+</div>
+            <div className="text-slate-600 text-sm mt-1">Patients Served</div>
           </div>
-          <div className="w-px h-12 bg-primary-foreground/20 hidden md:block" />
+          <div className="w-px h-12 bg-slate-200 hidden md:block" />
           <div className="text-center">
-            <div className="text-4xl font-bold">4.9/5</div>
-            <div className="text-primary-foreground/80">Average Rating</div>
+            <div className="text-4xl font-bold text-primary">4.9/5</div>
+            <div className="text-slate-600 text-sm mt-1">Average Rating</div>
           </div>
-          <div className="w-px h-12 bg-primary-foreground/20 hidden md:block" />
+          <div className="w-px h-12 bg-slate-200 hidden md:block" />
           <div className="text-center">
-            <div className="text-4xl font-bold">98%</div>
-            <div className="text-primary-foreground/80">Would Recommend</div>
+            <div className="text-4xl font-bold text-primary">98%</div>
+            <div className="text-slate-600 text-sm mt-1">Would Recommend</div>
           </div>
         </div>
       </div>

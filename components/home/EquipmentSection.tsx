@@ -14,8 +14,7 @@ const equipment = [
       "Read or use your phone",
       "Reduce neck, shoulder, and back strain",
     ],
-    image:
-      "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?q=80&w=1200&auto=format&fit=crop",
+    image: "/facedown-chair.png",
     highlight: false,
   },
   {
@@ -28,8 +27,7 @@ const equipment = [
       "Reduced pressure on neck and eyes",
       "Better rest during extended recovery",
     ],
-    image:
-      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1200&auto=format&fit=crop",
+    image: "/facedown-bed.png",
     highlight: false,
   },
   {
@@ -42,8 +40,7 @@ const equipment = [
       "Adjustable mirror system",
       "Portable car support accessories",
     ],
-    image:
-      "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?q=80&w=1200&auto=format&fit=crop",
+    image: "/complete-recovery-bundle.png",
     highlight: true,
   },
 ];
