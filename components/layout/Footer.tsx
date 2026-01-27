@@ -36,6 +36,21 @@ const serviceAreas = [
   "Vaughan",
   "Richmond Hill",
   "Oakville",
+  "Pickering",
+  "Ajax",
+  "Whitby",
+  "Burlington",
+  "Waterloo",
+  "Kitchener",
+  "Kingston",
+  "Barrie",
+  "Stephill",
+  "Berry",
+  "Aurora",
+  "Milton",
+  "Calidon",
+  "North York",
+  "Etobiko",
 ];
 
 export default function Footer() {

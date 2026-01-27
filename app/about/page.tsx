@@ -218,7 +218,21 @@ export default function AboutPage() {
                 "Vaughan",
                 "Richmond Hill",
                 "Oakville",
+                "Pickering",
+                "Ajax",
+                "Whitby",
                 "Burlington",
+                "Waterloo",
+                "Kitchener",
+                "Kingston",
+                "Barrie",
+                "Stephill",
+                "Berry",
+                "Aurora",
+                "Milton",
+                "Calidon",
+                "North York",
+                "Etobiko",
               ].map((city) => (
                 <div
                   key={city}

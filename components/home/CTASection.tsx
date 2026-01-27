@@ -90,6 +90,17 @@ export default function CTASection() {
                 "Ajax",
                 "Whitby",
                 "Burlington",
+                "Waterloo",
+                "Kitchener",
+                "Kingston",
+                "Barrie",
+                "Stephill",
+                "Berry",
+                "Aurora",
+                "Milton",
+                "Calidon",
+                "North York",
+                "Etobiko",
               ].map((area) => (
                 <div key={area} className="flex items-center gap-2">
                   <div className="w-2 h-2 rounded-full bg-primary" />
