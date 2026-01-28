@@ -19,14 +19,6 @@ const quickLinks = [
   { name: "Contact", href: "/contact" },
 ];
 
-const services = [
-  "Face-Down Recovery Chairs",
-  "Face-Down Recovery Beds",
-  "Complete Recovery Bundles",
-  "Mirror Systems",
-  "Car Support Accessories",
-];
-
 const serviceAreas = [
   "Toronto",
   "Mississauga",
@@ -112,16 +104,38 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Our Equipment */}
+          {/* Payment Methods */}
           <div>
-            <h3 className="text-lg font-bold mb-6">Our Equipment</h3>
-            <ul className="space-y-3">
-              {services.map((service) => (
-                <li key={service} className="text-background/70">
-                  {service}
-                </li>
-              ))}
-            </ul>
+            <h3 className="text-lg font-bold mb-6">We Accept</h3>
+            <p className="text-background/70 mb-4">
+              We currently accept payment from
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <div className="bg-white rounded-md p-2 flex items-center justify-center">
+                <Image
+                  src="/payments/visa.png"
+                  alt="Visa"
+                  width={48}
+                  height={32}
+                />
+              </div>
+              <div className="bg-white rounded-md p-2 flex items-center justify-center">
+                <Image
+                  src="/payments/mastercard.webp"
+                  alt="Mastercard"
+                  width={48}
+                  height={32}
+                />
+              </div>
+              <div className="bg-white rounded-md p-2 flex items-center justify-center">
+                <Image
+                  src="/payments/amex.webp"
+                  alt="American Express"
+                  width={48}
+                  height={32}
+                />
+              </div>
+            </div>
           </div>
 
           {/* Contact Info */}
