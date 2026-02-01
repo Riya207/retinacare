@@ -92,15 +92,14 @@ export default function CTASection() {
                 "Burlington",
                 "Waterloo",
                 "Kitchener",
-                "Kingston",
                 "Barrie",
-                "Stephill",
-                "Berry",
+                "Stouffville",
+                "Newmarket",
                 "Aurora",
                 "Milton",
-                "Calidon",
+                "Caledon",
                 "North York",
-                "Etobiko",
+                "Etobicoke",
               ].map((area) => (
                 <div key={area} className="flex items-center gap-2">
                   <div className="w-2 h-2 rounded-full bg-primary" />
@@ -111,8 +110,7 @@ export default function CTASection() {
             <div className="bg-card rounded-xl p-4 border border-border">
               <p className="text-sm text-muted-foreground">
                 <strong className="text-foreground">Extended Coverage:</strong>{" "}
-                From Kingston to Barrie, Burlington to Waterloo, and all
-                surrounding communities.
+                Burlington to Waterloo, and all surrounding communities.
               </p>
             </div>
           </div>

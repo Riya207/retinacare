@@ -196,8 +196,8 @@ export default function AboutPage() {
               </h2>
               <p className="text-primary-foreground/80 text-lg mb-6">
                 We provide delivery and service across a wide region, including
-                Toronto & Greater Toronto Area—from Kingston to Barrie,
-                Burlington to Waterloo, and all surrounding communities.
+                Toronto & Greater Toronto Area, Burlington to Waterloo, and all
+                surrounding communities.
               </p>
               <div className="bg-primary-foreground/10 rounded-xl p-6">
                 <h3 className="font-bold mb-2">Business Address</h3>
@@ -224,15 +224,14 @@ export default function AboutPage() {
                 "Burlington",
                 "Waterloo",
                 "Kitchener",
-                "Kingston",
                 "Barrie",
-                "Stephill",
-                "Berry",
+                "Stouffville",
+                "Newmarket",
                 "Aurora",
                 "Milton",
-                "Calidon",
+                "Caledon",
                 "North York",
-                "Etobiko",
+                "Etobicoke",
               ].map((city) => (
                 <div
                   key={city}

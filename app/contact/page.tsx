@@ -57,15 +57,14 @@ const serviceAreas = [
   "Burlington",
   "Waterloo",
   "Kitchener",
-  "Kingston",
   "Barrie",
-  "Stephill",
-  "Berry",
+  "Stouffville",
+  "Newmarket",
   "Aurora",
   "Milton",
-  "Calidon",
+  "Caledon",
   "North York",
-  "Etobiko",
+  "Etobicoke",
 ];
 
 export default function Contact() {

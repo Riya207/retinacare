@@ -1,5 +1,6 @@
-import { ArrowRight, Check, Mail, Phone, Star } from "lucide-react";
+import { ArrowRight, Check, Mail, Phone, Plus, Star } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { getAddons, getPricingPackages } from "@/lib/sanity";
@@ -15,7 +16,7 @@ const fallbackPackages = [
   {
     _id: "fallback-1",
     name: "1 Week Recovery Bundle",
-    priceLabel: "$395/bundle",
+    priceLabel: "$350/bundle",
     description: "Perfect for short-term healing needs",
     isPopular: false,
     features: [
@@ -30,7 +31,7 @@ const fallbackPackages = [
   {
     _id: "fallback-2",
     name: "10 Days Recovery Bundle",
-    priceLabel: "$475/bundle",
+    priceLabel: "$450/bundle",
     description: "Ideal for most surgeon-recommended recovery periods",
     isPopular: true,
     features: [
@@ -46,7 +47,7 @@ const fallbackPackages = [
   {
     _id: "fallback-3",
     name: "2 Weeks Recovery Bundle",
-    priceLabel: "$550/bundle",
+    priceLabel: "$500/bundle",
     description: "Best choice for longer face-down requirements",
     isPopular: false,
     features: [
@@ -106,6 +107,45 @@ export default async function Pricing() {
             your post-surgery needs, with professional delivery and setup right
             to your home.
           </p>
+
+          {/* Equipment Selection */}
+          <div className="flex items-center justify-center gap-4 md:gap-8 mt-12">
+            <div className="bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
+              <div className="relative w-40 h-40 md:size-64">
+                <Image
+                  src="/facedown-bed.png"
+                  alt="Face-down recovery bed"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-4 text-center">
+                <h3 className="font-heading font-semibold text-foreground">
+                  Bed Rental
+                </h3>
+              </div>
+            </div>
+
+            <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+              <Plus className="w-6 h-6 md:w-8 md:h-8 text-primary" />
+            </div>
+
+            <div className="bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
+              <div className="relative w-40 h-40 md:size-64">
+                <Image
+                  src="/facedown-chair-2.png"
+                  alt="Face-down recovery chair"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-4 text-center">
+                <h3 className="font-heading font-semibold text-foreground">
+                  Chair Rental
+                </h3>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

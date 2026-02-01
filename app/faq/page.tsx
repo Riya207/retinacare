@@ -88,7 +88,7 @@ const faqCategories = [
       {
         question: "What areas do you deliver to?",
         answer:
-          "We proudly serve Toronto, Mississauga, Brampton, Scarborough, Markham, Vaughan, Richmond Hill, Oakville, Pickering, Ajax, Whitby, Burlington, and surrounding areas. Our extended coverage reaches from Kingston to Barrie, Burlington to Waterloo.",
+          "We proudly serve Toronto, Mississauga, Brampton, Scarborough, Markham, Vaughan, Richmond Hill, Oakville, Pickering, Ajax, Whitby, Burlington, and surrounding areas. Our extended coverage reaches Burlington to Waterloo.",
       },
       {
         question: "How quickly can I get the equipment?",
