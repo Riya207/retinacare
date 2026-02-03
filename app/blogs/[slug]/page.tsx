@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -12,14 +12,6 @@ export const revalidate = 0; // Always fetch fresh data
 type Props = {
   params: Promise<{ slug: string }>;
 };
-
-function formatDate(dateString: string): string {
-  return new Date(dateString).toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
-}
 
 export async function generateStaticParams() {
   const slugs = await getBlogPostSlugs();
@@ -89,18 +81,6 @@ export default async function BlogPost({ params }: Props) {
               <span className="px-3 py-1 bg-secondary text-secondary-foreground text-xs font-medium rounded-full">
                 {post.category}
               </span>
-              <div className="flex items-center gap-2">
-                <User className="w-4 h-4" />
-                <span>{post.author}</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Calendar className="w-4 h-4" />
-                <span>{formatDate(post.publishedAt)}</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Clock className="w-4 h-4" />
-                <span>{post.readTime}</span>
-              </div>
             </div>
           </div>
 

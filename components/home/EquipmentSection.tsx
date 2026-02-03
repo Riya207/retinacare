@@ -27,7 +27,7 @@ const equipment = [
       "Reduced pressure on neck and eyes",
       "Better rest during extended recovery",
     ],
-    image: "/facedown-bed.png",
+    image: "/1.webp",
     highlight: false,
   },
   {

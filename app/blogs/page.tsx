@@ -1,4 +1,4 @@
-import { ArrowRight, Calendar, Clock, User } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -12,14 +12,6 @@ export const metadata: Metadata = {
 };
 
 export const revalidate = 0; // Always fetch fresh data
-
-function formatDate(dateString: string): string {
-  return new Date(dateString).toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
-}
 
 export default async function Blog() {
   const blogPosts = await getBlogPosts();
@@ -62,10 +54,6 @@ export default async function Blog() {
                   <span className="px-3 py-1 bg-secondary text-secondary-foreground text-xs font-medium rounded-full">
                     {post.category}
                   </span>
-                  <div className="flex items-center gap-1 text-muted-foreground text-sm">
-                    <Calendar className="w-4 h-4" />
-                    <span>{formatDate(post.publishedAt)}</span>
-                  </div>
                 </div>
                 <Link href={`/blogs/${post.slug.current}`}>
                   <h2 className="font-heading text-xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
@@ -75,17 +63,7 @@ export default async function Blog() {
                 <p className="text-muted-foreground mb-4 line-clamp-2">
                   {post.excerpt}
                 </p>
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-4 text-sm text-muted-foreground">
-                    <div className="flex items-center gap-1">
-                      <User className="w-4 h-4" />
-                      <span>{post.author}</span>
-                    </div>
-                    <div className="flex items-center gap-1">
-                      <Clock className="w-4 h-4" />
-                      <span>{post.readTime}</span>
-                    </div>
-                  </div>
+                <div className="flex items-center justify-end">
                   <Link
                     href={`/blogs/${post.slug.current}`}
                     className="text-primary font-medium text-sm flex items-center gap-1 hover:gap-2 transition-all"

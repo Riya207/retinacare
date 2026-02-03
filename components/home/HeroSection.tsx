@@ -26,7 +26,7 @@ const equipmentImages = [
     description: "Ergonomic design for daytime recovery",
   },
   {
-    src: "/facedown-bed.png",
+    src: "/1.webp",
     title: "Face-Down Recovery Bed",
     description: "Comfortable sleeping during recovery",
   },
