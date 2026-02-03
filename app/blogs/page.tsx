@@ -100,14 +100,190 @@ export default async function Blog() {
         </div>
       </section>
 
+      {/* Equipment Package Section */}
+      <section className="container mx-auto px-4 py-16">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground text-center mb-6">
+            Our Complete Recovery Package
+          </h2>
+          <p className="text-lg text-muted-foreground text-center mb-12 max-w-3xl mx-auto">
+            We provide a comprehensive package with four pieces of equipment —
+            two for seated facedown positioning and two for sleeping. Having
+            multiple options helps you find the best ergonomic fit for your
+            needs, and eliminates the need to move heavy items around your home
+            during recovery.
+          </p>
+
+          {/* Seated Equipment */}
+          <div className="mb-16">
+            <h3 className="font-heading text-2xl font-semibold text-foreground mb-8 flex items-center gap-3">
+              <span className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
+                1
+              </span>
+              Seated Recovery Equipment
+            </h3>
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
+                <div className="aspect-[4/3] relative">
+                  <Image
+                    src="/portablechair.webp"
+                    alt="Face Down Recovery Chair"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-6">
+                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
+                    Face Down Chair
+                  </h4>
+                  <p className="text-muted-foreground">
+                    The most commonly used device during recovery. Sturdy,
+                    ergonomic, and designed for extended comfort during facedown
+                    positioning.
+                  </p>
+                </div>
+              </div>
+              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
+                <div className="aspect-[4/3] relative">
+                  <Image
+                    src="/portable-seated.webp"
+                    alt="Portable Seated Device"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-6">
+                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
+                    Portable Seated Device
+                  </h4>
+                  <p className="text-muted-foreground">
+                    A compact, portable option that can be placed on a tabletop
+                    or your lap — perfect for moving between rooms or traveling.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Sleep Equipment */}
+          <div className="mb-16">
+            <h3 className="font-heading text-2xl font-semibold text-foreground mb-8 flex items-center gap-3">
+              <span className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
+                2
+              </span>
+              Sleep Equipment
+            </h3>
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
+                <div className="aspect-[4/3] relative">
+                  <Image
+                    src="/2.webp"
+                    alt="Bed Attachment for Facedown Sleep"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-6">
+                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
+                    Bed Attachment
+                  </h4>
+                  <p className="text-muted-foreground">
+                    Attaches to any unobstructed side of your bed, allowing you
+                    to sleep facedown on your own mattress for familiar comfort.
+                  </p>
+                </div>
+              </div>
+              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
+                <div className="aspect-[4/3] relative">
+                  <Image
+                    src="/1.webp"
+                    alt="Face Down Recovery Bed"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-6">
+                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
+                    Face Down Bed
+                  </h4>
+                  <p className="text-muted-foreground">
+                    A portable massage-style table that can be placed anywhere
+                    in your home — ideal for resting in different rooms.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Complementary Items */}
+          <div className="mb-16">
+            <h3 className="font-heading text-2xl font-semibold text-foreground mb-8 flex items-center gap-3">
+              <span className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
+                3
+              </span>
+              Included Accessories
+            </h3>
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
+                <div className="aspect-[4/3] relative">
+                  <Image
+                    src="/chair-mirror.webp"
+                    alt="Facedown Mirror in Use"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-6">
+                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
+                    Facedown Mirror
+                  </h4>
+                  <p className="text-muted-foreground">
+                    A custom-designed mirror that lets you see what&apos;s in
+                    front of you while facedown — watch TV, read, or interact
+                    with those around you.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Delivery & Setup */}
+          <div className="bg-secondary/30 rounded-2xl p-8">
+            <h3 className="font-heading text-2xl font-semibold text-foreground mb-6">
+              Delivery & Setup
+            </h3>
+            <div className="space-y-4 text-muted-foreground">
+              <p>
+                A trained professional will deliver your package and customize
+                each piece to your comfort. At the end of your rental,
+                we&apos;ll follow up to arrange an extension if needed or
+                schedule pickup.
+              </p>
+              <p>
+                <strong className="text-foreground">Planning ahead?</strong> For
+                scheduled surgeries, we can deliver a few days early so you can
+                familiarize yourself with the equipment before your procedure —
+                at no extra charge. Your rental begins on the day of surgery.
+              </p>
+              <p>
+                <strong className="text-foreground">Prefer to pick up?</strong>{" "}
+                All equipment is portable and fits in a standard vehicle. Setup
+                is tool-free, and we&apos;ll send instructional videos via
+                email.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="bg-secondary/50">
         <div className="container-section">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="section-heading">Need Recovery Equipment?</h2>
+            <h2 className="section-heading">Ready to Book Your Equipment?</h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Professional face-down recovery equipment can make your healing
-              journey significantly easier. Contact us to learn more.
+              Get everything you need for a comfortable recovery delivered and
+              set up by our professionals. Contact us to reserve your package.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg">

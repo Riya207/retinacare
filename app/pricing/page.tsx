@@ -121,7 +121,7 @@ export default async function Pricing() {
               </div>
               <div className="p-4 text-center">
                 <h3 className="font-heading font-semibold text-foreground">
-                  Bed Rental
+                  Facedown Recovery Bed
                 </h3>
               </div>
             </div>
@@ -141,7 +141,7 @@ export default async function Pricing() {
               </div>
               <div className="p-4 text-center">
                 <h3 className="font-heading font-semibold text-foreground">
-                  Chair Rental
+                  Portable Seated Chair
                 </h3>
               </div>
             </div>
