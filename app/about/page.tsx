@@ -95,7 +95,7 @@ export default function AboutPage() {
           </div>
           <div className="relative aspect-4/3">
             <Image
-              src="https://images.unsplash.com/photo-1761839258044-e59f324b5a7f?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              src="/chair-mirror.webp"
               alt="Medical care team"
               fill
               className="rounded-2xl shadow-card object-cover"
