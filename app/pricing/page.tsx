@@ -212,6 +212,24 @@ export default async function Pricing() {
           All prices include applicable taxes and scheduled delivery within the
           GTA.
         </p>
+
+        {/* Price Matching Policy */}
+        <div className="mt-10 bg-linear-to-r from-primary/10 via-primary/5 to-primary/10 border border-primary/20 rounded-2xl p-6 md:p-8 text-center">
+          <div className="flex flex-col md:flex-row items-center justify-start gap-4">
+            <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+              <Check className="w-6 h-6 text-primary" />
+            </div>
+            <div>
+              <h3 className="text-left font-heading text-lg md:text-xl font-bold text-foreground mb-1">
+                Price Matching Policy
+              </h3>
+              <p className="text-muted-foreground">
+                If you find a better price from another supplier, let us know
+                and we'll match it.
+              </p>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section className="container-section">

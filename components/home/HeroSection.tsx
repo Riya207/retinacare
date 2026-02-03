@@ -106,10 +106,10 @@ export default function HeroSection() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="text-base">
-                <a href="tel:4168174112">
+                <Link href="tel:4168174112">
                   <Phone className="mr-2 w-5 h-5" />
                   Call Us
-                </a>
+                </Link>
               </Button>
             </div>
           </div>

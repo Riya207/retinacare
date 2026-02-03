@@ -134,6 +134,14 @@ export default function Footer() {
                   height={32}
                 />
               </div>
+              <div className="bg-white rounded-md p-2 flex items-center justify-center">
+                <Image
+                  src="/payments/interac.png"
+                  alt="Interac"
+                  width={48}
+                  height={32}
+                />
+              </div>
             </div>
           </div>
 
@@ -142,22 +150,31 @@ export default function Footer() {
             <h3 className="text-lg font-bold mb-6">Contact Us</h3>
             <ul className="space-y-4">
               <li>
-                <a
+                <Link
                   href="tel:4168174112"
                   className="flex items-start gap-3 text-background/70 hover:text-primary transition-colors"
                 >
                   <Phone className="w-5 h-5 mt-0.5 shrink-0" />
                   <span>416-817-4112</span>
-                </a>
+                </Link>
               </li>
               <li>
-                <a
+                <Link
+                  href="tel:4168271351"
+                  className="flex items-start gap-3 text-background/70 hover:text-primary transition-colors"
+                >
+                  <Phone className="w-5 h-5 mt-0.5 shrink-0" />
+                  <span>416-827-1351</span>
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="mailto:info@retinacarerentals.ca"
                   className="flex items-start gap-3 text-background/70 hover:text-primary transition-colors"
                 >
                   <Mail className="w-5 h-5 mt-0.5 shrink-0" />
                   <span>info@retinacarerentals.ca</span>
-                </a>
+                </Link>
               </li>
               <li className="flex items-start gap-3 text-background/70">
                 <MapPin className="w-5 h-5 mt-0.5 shrink-0" />

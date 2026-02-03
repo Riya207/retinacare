@@ -11,7 +11,7 @@ const navLinks = [
   { name: "About", href: "/about" },
   { name: "Pricing", href: "/pricing" },
   { name: "FAQ", href: "/faq" },
-  { name: "Learning Hub", href: "/blogs" },
+  { name: "Learning Hub & Equipments", href: "/blogs" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -27,20 +27,27 @@ export default function Header() {
       <div className="hidden md:block bg-primary text-primary-foreground py-2">
         <div className="container mx-auto px-4 flex justify-between items-center text-sm">
           <div className="flex items-center gap-6">
-            <a
+            <Link
               href="tel:4168174112"
               className="flex items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <Phone className="w-4 h-4" />
               <span>416-817-4112</span>
-            </a>
-            <a
+            </Link>
+            <Link
+              href="tel:4168271351"
+              className="flex items-center gap-2 hover:opacity-80 transition-opacity"
+            >
+              <Phone className="w-4 h-4" />
+              <span>416-827-1351</span>
+            </Link>
+            <Link
               href="mailto:info@retinacarerentals.ca"
               className="flex items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <Mail className="w-4 h-4" />
               <span>info@retinacarerentals.ca</span>
-            </a>
+            </Link>
           </div>
           <div className="text-sm">
             <span>Mon-Sun: 9 AM – 7 PM | Serving Toronto & GTA</span>
