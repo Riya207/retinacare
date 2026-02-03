@@ -113,7 +113,7 @@ export default async function Pricing() {
             <div className="bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
               <div className="relative w-40 h-40 md:size-64">
                 <Image
-                  src="/facedown-bed.png"
+                  src="/1.png"
                   alt="Face-down recovery bed"
                   fill
                   className="object-cover"
