@@ -47,7 +47,7 @@ export default async function BlogPost({ params }: Props) {
   return (
     <>
       {/* Hero Image */}
-      <div className="w-full h-[40vh] md:h-[50vh] relative overflow-hidden">
+      <div className="w-full h-[50vh] md:h-[60vh] relative overflow-hidden">
         <Image
           src={urlFor(post.image).width(1200).height(600).url()}
           alt={post.title}
@@ -55,7 +55,6 @@ export default async function BlogPost({ params }: Props) {
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-linear-to-t from-background/80 to-transparent" />
       </div>
 
       {/* Article Content */}
