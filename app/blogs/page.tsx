@@ -104,7 +104,7 @@ export default async function Blog() {
               <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
                 <div className="aspect-[4/3] relative">
                   <Image
-                    src="/portablechair.webp"
+                    src="/6.jpeg"
                     alt="Face Down Recovery Chair"
                     fill
                     className="object-cover"
@@ -124,7 +124,7 @@ export default async function Blog() {
               <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
                 <div className="aspect-[4/3] relative">
                   <Image
-                    src="/portable-seated.webp"
+                    src="/7.jpeg"
                     alt="Portable Seated Device"
                     fill
                     className="object-cover"
@@ -155,7 +155,7 @@ export default async function Blog() {
               <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
                 <div className="aspect-[4/3] relative">
                   <Image
-                    src="/2.webp"
+                    src="/8.jpeg"
                     alt="Bed Attachment for Facedown Sleep"
                     fill
                     className="object-cover"
@@ -174,7 +174,7 @@ export default async function Blog() {
               <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
                 <div className="aspect-[4/3] relative">
                   <Image
-                    src="/1.webp"
+                    src="/2.jpeg"
                     alt="Face Down Recovery Bed"
                     fill
                     className="object-cover"
@@ -205,7 +205,7 @@ export default async function Blog() {
               <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
                 <div className="aspect-[4/3] relative">
                   <Image
-                    src="/chair-mirror.webp"
+                    src="/5.jpeg"
                     alt="Facedown Mirror in Use"
                     fill
                     className="object-cover"

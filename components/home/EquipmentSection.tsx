@@ -14,7 +14,7 @@ const equipment = [
       "Read or use your phone",
       "Reduce neck, shoulder, and back strain",
     ],
-    image: "/facedown-chair.png",
+    image: "/3.jpeg",
     highlight: false,
   },
   {
@@ -27,7 +27,7 @@ const equipment = [
       "Reduced pressure on neck and eyes",
       "Better rest during extended recovery",
     ],
-    image: "/1.webp",
+    image: "/6.jpeg",
     highlight: false,
   },
   {

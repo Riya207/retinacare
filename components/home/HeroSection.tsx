@@ -21,12 +21,12 @@ const features = [
 
 const equipmentImages = [
   {
-    src: "/facedown-chair.png",
+    src: "/2.jpeg",
     title: "Face-Down Recovery Chair",
     description: "Ergonomic design for daytime recovery",
   },
   {
-    src: "/1.webp",
+    src: "/5.jpeg",
     title: "Face-Down Recovery Bed",
     description: "Comfortable sleeping during recovery",
   },

@@ -60,7 +60,7 @@ export default function WhoIsThisFor() {
         <div className="relative">
           <div className="aspect-square rounded-2xl overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=800&auto=format&fit=crop"
+              src="/4.jpeg"
               alt="Medical care and support"
               fill
               sizes="(min-width: 1000px) 45vw, 82vw"
