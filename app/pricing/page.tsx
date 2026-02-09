@@ -111,7 +111,7 @@ export default async function Pricing() {
           {/* Equipment Selection */}
           <div className="flex items-center justify-center gap-4 md:gap-8 mt-12">
             <div className="bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
-              <div className="relative w-40 h-40 md:size-64">
+              <div className="relative w-40 h-40 md:w-96 md:h-64">
                 <Image
                   src="/8.jpeg"
                   alt="Face-down recovery bed"
@@ -131,7 +131,7 @@ export default async function Pricing() {
             </div>
 
             <div className="bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
-              <div className="relative w-40 h-40 md:size-64">
+              <div className="relative w-40 h-40 md:w-96 md:h-64">
                 <Image
                   src="/3.jpeg"
                   alt="Face-down recovery chair"

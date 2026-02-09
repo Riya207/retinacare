@@ -80,145 +80,145 @@ export default async function Blog() {
 
       {/* Equipment Package Section */}
       <section className="container mx-auto px-4 py-16">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground text-center mb-6">
-            Our Complete Recovery Package
+        <div className="max-w-6xl mx-auto">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground text-center mb-12">
+            Our Equipments
           </h2>
-          <p className="text-lg text-muted-foreground text-center mb-12 max-w-3xl mx-auto">
-            We provide a comprehensive package with four pieces of equipment —
-            two for seated facedown positioning and two for sleeping. Having
-            multiple options helps you find the best ergonomic fit for your
-            needs, and eliminates the need to move heavy items around your home
-            during recovery.
-          </p>
 
-          {/* Seated Equipment */}
-          <div className="mb-16">
-            <h3 className="font-heading text-2xl font-semibold text-foreground mb-8 flex items-center gap-3">
-              <span className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
-                1
-              </span>
-              Seated Recovery Equipment
-            </h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
-                <div className="aspect-[4/3] relative">
-                  <Image
-                    src="/6.jpeg"
-                    alt="Face Down Recovery Chair"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="p-6">
-                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
-                    Face Down Chair
-                  </h4>
-                  <p className="text-muted-foreground">
-                    The most commonly used device during recovery. Sturdy,
-                    ergonomic, and designed for extended comfort during facedown
-                    positioning.
+          <div className="space-y-16 mb-20">
+            {/* Facedown Recovery Bed */}
+            <div>
+              <h3 className="text-2xl font-bold mb-6 text-foreground font-heading border-l-4 border-primary pl-4">
+                Facedown Recovery Bed
+              </h3>
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/8.jpeg"
+                      alt="Facedown Recovery Bed Device"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground">
+                    Facedown Recovery Bed
                   </p>
                 </div>
-              </div>
-              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
-                <div className="aspect-[4/3] relative">
-                  <Image
-                    src="/7.jpeg"
-                    alt="Portable Seated Device"
-                    fill
-                    className="object-cover"
-                  />
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/5.jpeg"
+                      alt="Facedown Recovery Bed Usage 1"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground"></p>
                 </div>
-                <div className="p-6">
-                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
-                    Portable Seated Device
-                  </h4>
-                  <p className="text-muted-foreground">
-                    A compact, portable option that can be placed on a tabletop
-                    or your lap — perfect for moving between rooms or traveling.
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/6.jpeg"
+                      alt="Facedown Recovery Bed Usage 2"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground"></p>
+                </div>
+              </div>
+            </div>
+
+            {/* Facedown Chair */}
+            <div>
+              <h3 className="text-2xl font-bold mb-6 text-foreground font-heading border-l-4 border-primary pl-4">
+                Facedown Chair
+              </h3>
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/1.jpeg"
+                      alt="Facedown Chair Device"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground">
+                    Facedown Chair
+                  </p>
+                </div>
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/3.jpeg"
+                      alt="Facedown Chair Usage"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground"></p>
+                </div>
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/tv.png"
+                      alt="Facedown Chair Usage"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground">
+                    Watch TV comfortably
                   </p>
                 </div>
               </div>
             </div>
-          </div>
 
-          {/* Sleep Equipment */}
-          <div className="mb-16">
-            <h3 className="font-heading text-2xl font-semibold text-foreground mb-8 flex items-center gap-3">
-              <span className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
-                2
-              </span>
-              Sleep Equipment
-            </h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
-                <div className="aspect-[4/3] relative">
-                  <Image
-                    src="/8.jpeg"
-                    alt="Bed Attachment for Facedown Sleep"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="p-6">
-                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
-                    Bed Attachment
-                  </h4>
-                  <p className="text-muted-foreground">
-                    Attaches to any unobstructed side of your bed, allowing you
-                    to sleep facedown on your own mattress for familiar comfort.
+            {/* Portable Seated Support */}
+            <div>
+              <h3 className="text-2xl font-bold mb-6 text-foreground font-heading border-l-4 border-primary pl-4">
+                Portable Seated Support
+              </h3>
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/7.jpeg"
+                      alt="Portable Seated Support Device"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground">
+                    Portable Seated Support
                   </p>
                 </div>
-              </div>
-              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
-                <div className="aspect-[4/3] relative">
-                  <Image
-                    src="/2.jpeg"
-                    alt="Face Down Recovery Bed"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="p-6">
-                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
-                    Face Down Bed
-                  </h4>
-                  <p className="text-muted-foreground">
-                    A portable massage-style table that can be placed anywhere
-                    in your home — ideal for resting in different rooms.
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/4.jpeg"
+                      alt="Portable Seated Support Usage"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground">
+                    Use Mobile Phone comfortably
                   </p>
                 </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Complementary Items */}
-          <div className="mb-16">
-            <h3 className="font-heading text-2xl font-semibold text-foreground mb-8 flex items-center gap-3">
-              <span className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
-                3
-              </span>
-              Included Accessories
-            </h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-card">
-                <div className="aspect-[4/3] relative">
-                  <Image
-                    src="/5.jpeg"
-                    alt="Facedown Mirror in Use"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="p-6">
-                  <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
-                    Facedown Mirror
-                  </h4>
-                  <p className="text-muted-foreground">
-                    A custom-designed mirror that lets you see what&apos;s in
-                    front of you while facedown — watch TV, read, or interact
-                    with those around you.
+                <div className="flex flex-col">
+                  <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
+                    <Image
+                      src="/car.png"
+                      alt="Portable Seated Support Usage"
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm text-center font-medium text-muted-foreground">
+                    Travel comfortably
                   </p>
                 </div>
               </div>
