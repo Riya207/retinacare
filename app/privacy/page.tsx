@@ -139,7 +139,7 @@ export default function PrivacyPolicy() {
                 <p>4300 Steeles Ave West, Units 4, 5 & 6</p>
                 <p>Woodbridge, ON L4L 4C2</p>
                 <p>Email: info@retinacarerentals.ca</p>
-                <p>Phone: 416-817-4112</p>
+                <p>Phone: 416-817-4112 / 416-827-1351</p>
               </div>
             </div>
           </section>

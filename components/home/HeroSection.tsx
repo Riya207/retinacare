@@ -98,19 +98,29 @@ export default function HeroSection() {
               ))}
             </ul>
 
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button asChild size="lg" className="text-base">
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-6">
+              <Button asChild size="lg" className="text-base px-8 h-12">
                 <Link href="/contact">
                   Book Equipment Now
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="text-base">
-                <Link href="tel:4168174112">
-                  <Phone className="mr-2 w-5 h-5" />
-                  Call Us
+              <div className="flex flex-col md:flex-row md:items-center gap-3 md:gap-6">
+                <Link
+                  href="tel:4168174112"
+                  className="group flex items-center gap-2 text-foreground hover:text-primary transition-colors"
+                >
+                  <Phone className="w-4 h-4 text-foreground/70 group-hover:text-primary transition-colors" />
+                  <span className="font-bold tabular-nums">416-817-4112</span>
                 </Link>
-              </Button>
+                <Link
+                  href="tel:4168271351"
+                  className="group flex items-center gap-2 text-foreground hover:text-primary transition-colors"
+                >
+                  <Phone className="w-4 h-4 text-foreground/70 group-hover:text-primary transition-colors" />
+                  <span className="font-bold tabular-nums">416-827-1351</span>
+                </Link>
+              </div>
             </div>
           </div>
 

@@ -11,9 +11,15 @@ export const metadata: Metadata = {
 const contactInfo = [
   {
     icon: Phone,
-    title: "Phone",
+    title: "Phone 1",
     value: "416-817-4112",
     href: "tel:4168174112",
+  },
+  {
+    icon: Phone,
+    title: "Phone 2",
+    value: "416-827-1351",
+    href: "tel:4168271351",
   },
   {
     icon: Mail,
@@ -154,13 +160,22 @@ export default function Contact() {
               <p className="text-primary-foreground/80 mb-4">
                 Our team responds quickly to phone calls and emails.
               </p>
-              <a
-                href="tel:4168174112"
-                className="inline-flex items-center gap-2 bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors"
-              >
-                <Phone className="w-5 h-5" />
-                Call Now: 416-817-4112
-              </a>
+              <div className="flex flex-col gap-3">
+                <a
+                  href="tel:4168174112"
+                  className="inline-flex items-center gap-2 bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors w-full"
+                >
+                  <Phone className="w-5 h-5" />
+                  Call Now: 416-817-4112
+                </a>
+                <a
+                  href="tel:4168271351"
+                  className="inline-flex items-center gap-2 bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors w-full"
+                >
+                  <Phone className="w-5 h-5" />
+                  Call Now: 416-827-1351
+                </a>
+              </div>
             </div>
           </div>
         </div>

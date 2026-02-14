@@ -23,7 +23,7 @@ const fallbackPackages = [
       "Face-down recovery chair",
       "Adjustable face-down recovery bed",
       "Ergonomic 2-way mirror for TV/tablet viewing",
-      "Portable car support piece",
+      "Portable car support and table piece",
       "Cleaned & sanitized cushions and covers",
       "Delivery & setup assistance",
     ],
@@ -38,7 +38,7 @@ const fallbackPackages = [
       "Face-down recovery chair",
       "Adjustable face-down recovery bed",
       "Ergonomic 2-way mirror for TV/tablet viewing",
-      "Portable car support piece",
+      "Portable car support and table piece",
       "Cleaned & sanitized cushions and covers",
       "Delivery & setup assistance",
       "Extended support hours",
@@ -54,7 +54,7 @@ const fallbackPackages = [
       "Face-down recovery chair",
       "Adjustable face-down recovery bed",
       "Ergonomic 2-way mirror for TV/tablet viewing",
-      "Portable car support piece",
+      "Portable car support and table piece",
       "Cleaned & sanitized cushions and covers",
       "Delivery & setup assistance",
       "Extended support hours",
@@ -66,18 +66,31 @@ const fallbackPackages = [
 const fallbackAddons = [
   {
     _id: "addon-1",
+    name: "Adjustable facedown recovery bed",
+    description: "Supports various angles for optimal comfort and healing",
+    isIncluded: true,
+  },
+  {
+    _id: "addon-2",
+    name: "Face-down recovery chair",
+    description:
+      "Provides comfortable seating with proper support for face-down positioning",
+    isIncluded: true,
+  },
+  {
+    _id: "addon-3",
+    name: "Portable Car Support and Table Piece",
+    description: "Ensures correct positioning even during travel",
+    isIncluded: true,
+  },
+  {
+    _id: "addon-4",
     name: "2-Way Adjustable Mirror",
     description: "For entertainment and interaction without lifting your head",
     isIncluded: true,
   },
   {
-    _id: "addon-2",
-    name: "Portable Car Piece",
-    description: "Ensures correct positioning even during travel",
-    isIncluded: true,
-  },
-  {
-    _id: "addon-3",
+    _id: "addon-5",
     name: "Sanitized Padding & Face Cushions",
     description: "Fresh, clean cushions for every rental",
     isIncluded: true,
@@ -109,9 +122,9 @@ export default async function Pricing() {
           </p>
 
           {/* Equipment Selection */}
-          <div className="flex items-center justify-center gap-4 md:gap-8 mt-12">
-            <div className="bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
-              <div className="relative w-40 h-40 md:w-96 md:h-64">
+          <div className="flex flex-wrap items-center justify-center gap-3 md:gap-6 mt-12">
+            <div className="w-36 md:w-56 bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
+              <div className="relative aspect-square w-full bg-muted">
                 <Image
                   src="/8.jpeg"
                   alt="Face-down recovery bed"
@@ -119,19 +132,19 @@ export default async function Pricing() {
                   className="object-cover"
                 />
               </div>
-              <div className="p-4 text-center">
-                <h3 className="font-heading font-semibold text-foreground">
+              <div className="p-3 text-center">
+                <h3 className="font-heading text-sm font-semibold text-foreground">
                   Facedown Recovery Bed
                 </h3>
               </div>
             </div>
 
-            <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-              <Plus className="w-6 h-6 md:w-8 md:h-8 text-primary" />
+            <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+              <Plus className="w-4 h-4 md:w-5 md:h-5 text-primary" />
             </div>
 
-            <div className="bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
-              <div className="relative w-40 h-40 md:w-96 md:h-64">
+            <div className="w-36 md:w-56 bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
+              <div className="relative aspect-square w-full bg-muted">
                 <Image
                   src="/3.jpeg"
                   alt="Face-down recovery chair"
@@ -139,9 +152,49 @@ export default async function Pricing() {
                   className="object-cover"
                 />
               </div>
-              <div className="p-4 text-center">
-                <h3 className="font-heading font-semibold text-foreground">
-                  Portable Seated Chair
+              <div className="p-3 text-center">
+                <h3 className="font-heading text-sm font-semibold text-foreground">
+                  Facedown Recovery Chair
+                </h3>
+              </div>
+            </div>
+
+            <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+              <Plus className="w-4 h-4 md:w-5 md:h-5 text-primary" />
+            </div>
+
+            <div className="w-36 md:w-56 bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
+              <div className="relative aspect-square w-full bg-muted">
+                <Image
+                  src="/portable-seated.webp"
+                  alt="Portable seated support"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-3 text-center">
+                <h3 className="font-heading text-sm font-semibold text-foreground">
+                  Portable Seated Support
+                </h3>
+              </div>
+            </div>
+
+            <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+              <Plus className="w-4 h-4 md:w-5 md:h-5 text-primary" />
+            </div>
+
+            <div className="w-36 md:w-56 bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
+              <div className="relative aspect-square w-full bg-muted">
+                <Image
+                  src="/mirror.png"
+                  alt="2-Way adjustable mirror"
+                  fill
+                  className="object-contain p-2"
+                />
+              </div>
+              <div className="p-3 text-center">
+                <h3 className="font-heading text-sm font-semibold text-foreground">
+                  2-Way Adjustable Mirror
                 </h3>
               </div>
             </div>
@@ -302,6 +355,13 @@ export default async function Pricing() {
                 >
                   <Phone className="w-5 h-5 text-primary" />
                   <span className="font-semibold">416-817-4112</span>
+                </a>
+                <a
+                  href="tel:4168271351"
+                  className="flex items-center gap-3 text-foreground hover:text-primary transition-colors"
+                >
+                  <Phone className="w-5 h-5 text-primary" />
+                  <span className="font-semibold">416-827-1351</span>
                 </a>
                 <a
                   href="mailto:info@retinacarerentals.ca"

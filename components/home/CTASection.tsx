@@ -18,18 +18,36 @@ export default function CTASection() {
             </p>
 
             <div className="space-y-4 mb-8">
-              <a
-                href="tel:4168174112"
-                className="flex items-center gap-3 text-foreground hover:text-primary transition-colors"
-              >
-                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
-                  <Phone className="w-5 h-5 text-primary" />
-                </div>
-                <div>
-                  <div className="text-sm text-muted-foreground">Call Now</div>
-                  <div className="font-semibold">416-817-4112</div>
-                </div>
-              </a>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <a
+                  href="tel:4168174112"
+                  className="flex items-center gap-3 text-foreground hover:text-primary transition-colors"
+                >
+                  <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
+                    <Phone className="w-5 h-5 text-primary" />
+                  </div>
+                  <div>
+                    <div className="text-sm text-muted-foreground">
+                      Call Now
+                    </div>
+                    <div className="font-semibold">416-817-4112</div>
+                  </div>
+                </a>
+                <a
+                  href="tel:4168271351"
+                  className="flex items-center gap-3 text-foreground hover:text-primary transition-colors"
+                >
+                  <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
+                    <Phone className="w-5 h-5 text-primary" />
+                  </div>
+                  <div>
+                    <div className="text-sm text-muted-foreground">
+                      Call Now
+                    </div>
+                    <div className="font-semibold">416-827-1351</div>
+                  </div>
+                </a>
+              </div>
               <a
                 href="mailto:info@retinacarerentals.ca"
                 className="flex items-center gap-3 text-foreground hover:text-primary transition-colors"

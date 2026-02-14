@@ -121,7 +121,8 @@ export default function TermsOfService() {
             </h2>
             <p className="mb-4 leading-relaxed">
               Questions about the Terms of Service should be sent to us at
-              info@retinacarerentals.ca or by calling 416-817-4112.
+              info@retinacarerentals.ca or by calling 416-817-4112 or
+              416-827-1351.
             </p>
           </section>
         </div>

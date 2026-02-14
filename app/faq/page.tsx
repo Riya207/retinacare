@@ -68,7 +68,7 @@ const faqCategories = [
       {
         question: "Do prices include delivery?",
         answer:
-          "Yes! All package prices shown include standard delivery within the Greater Toronto Area. Remote delivery areas may have additional charges—contact us for details.",
+          "Yes! All package prices shown include standard delivery within the Greater Toronto Area(* condition applied). Remote delivery areas may have additional charges—contact us for details.",
       },
       {
         question: "Are there any hidden fees?",
@@ -190,6 +190,13 @@ export default function FAQ() {
               >
                 <Phone className="w-5 h-5 text-primary" />
                 <span className="font-semibold">416-817-4112</span>
+              </a>
+              <a
+                href="tel:4168271351"
+                className="inline-flex items-center justify-center gap-2 bg-card rounded-xl px-6 py-4 border border-border hover:border-primary transition-colors"
+              >
+                <Phone className="w-5 h-5 text-primary" />
+                <span className="font-semibold">416-827-1351</span>
               </a>
               <a
                 href="mailto:info@retinacarerentals.ca"

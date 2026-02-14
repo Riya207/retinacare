@@ -31,6 +31,19 @@ const equipment = [
     highlight: false,
   },
   {
+    title: "Portable Seated Support",
+    description:
+      "Compact and lightweight support for maintaining face-down positioning on the go.",
+    features: [
+      "Lightweight and portable design",
+      "Use at home, in the car, or travelling",
+      "Adjustable height and angle",
+      "Folds flat for easy storage",
+    ],
+    image: "/4.jpeg",
+    highlight: false,
+  },
+  {
     title: "Complete Recovery Bundles",
     description:
       "Our most popular option. Everything you need for stress-free recovery.",
@@ -38,7 +51,7 @@ const equipment = [
       "Face-down recovery chair",
       "Face-down recovery bed",
       "Adjustable mirror system",
-      "Portable car support accessories",
+      "Portable seated support",
     ],
     image: "/facedown-bundle.png",
     highlight: true,
@@ -57,7 +70,7 @@ export default function EquipmentSection() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8 items-stretch">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
           {equipment.map((item) => (
             <div
               key={item.title}
