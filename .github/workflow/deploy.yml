@@ -1,0 +1,30 @@
+name: Deploy Next JS and Sanity
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.VPS_IP }}
+          username: ${{ secrets.VPS_USERNAME }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: 22
+          script: |
+            cd retinacare
+            git pull origin main
+
+            # Deploy Strapi
+            cd server
+            bun install
+            bun run build
+            pm2 restart retinacare --update-env || pm2 start bun --name "retinacare" -- run start
