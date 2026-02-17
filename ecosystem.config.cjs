@@ -2,7 +2,7 @@ module.exports = {
     apps: [
         {
             name: "retinacare",
-            script: "bun",
+            script: "/root/.bun/bin/bun",
             args: "start",
             cwd: "/root/retinacare",
             env: {
