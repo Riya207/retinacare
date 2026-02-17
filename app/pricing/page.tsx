@@ -166,7 +166,7 @@ export default async function Pricing() {
             <div className="w-36 md:w-56 bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
               <div className="relative aspect-square w-full bg-muted">
                 <Image
-                  src="/portable-seated.webp"
+                  src="/7.jpeg"
                   alt="Portable seated support"
                   fill
                   className="object-cover"

@@ -211,7 +211,7 @@ export default async function Blog() {
                 <div className="flex flex-col">
                   <div className="relative aspect-4/3 w-full overflow-hidden rounded-lg border bg-muted">
                     <Image
-                      src="/car.png"
+                      src="/car.jpeg"
                       alt="Portable Seated Support Usage"
                       fill
                       className="object-cover"
