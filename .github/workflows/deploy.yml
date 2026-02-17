@@ -21,6 +21,9 @@ jobs:
           port: 22
           script: |
             source ~/.bashrc
+            export NVM_DIR="$HOME/.nvm"
+            source "$NVM_DIR/nvm.sh"
+
             cd retinacare
             git pull origin main
             nvm use 20.20.0
