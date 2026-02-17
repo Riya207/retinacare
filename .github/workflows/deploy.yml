@@ -22,9 +22,6 @@ jobs:
           script: |
             cd retinacare
             git pull origin main
-
-            # Deploy Strapi
-            cd server
             bun install
             bun run build
             pm2 restart retinacare --update-env || pm2 start bun --name "retinacare" -- run start
