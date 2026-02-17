@@ -20,6 +20,7 @@ jobs:
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           port: 22
           script: |
+            source ~/.bashrc
             cd retinacare
             git pull origin main
             bun install
